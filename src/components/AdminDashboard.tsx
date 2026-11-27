@@ -42,7 +42,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
             <div className="flex items-center gap-2">
               <span className="w-2.5 h-2.5 rounded-full bg-[#A8B8A0]" />
               <span className="text-[11px] font-semibold text-[#A86C53] uppercase tracking-wider">
-                Prana Wellness Pre-Launch Operations
+                Praanawellcare Pre-Launch Operations
               </span>
             </div>
             <h3 className="font-serif text-2xl font-semibold text-[#24483A] mt-0.5">
@@ -254,7 +254,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
 
         {/* Footer */}
         <div className="pt-4 border-t border-[#E8DFD0] flex items-center justify-between text-xs text-[#5A645C]">
-          <span>Prana Clinical Governance Platform v1.0.0</span>
+          <span>Praanawellcare Clinical Governance Platform v1.0.0</span>
           <button
             onClick={onClose}
             className="px-4 py-2 bg-[#24483A] text-white rounded-lg hover:bg-[#1A342A] transition-colors"

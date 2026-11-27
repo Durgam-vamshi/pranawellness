@@ -55,7 +55,7 @@ export const ExpertsView: React.FC<ExpertsViewProps> = ({
             Our Clinical Faculty & Practitioners
           </h1>
           <p className="text-base text-[#5A645C] max-w-2xl mx-auto leading-relaxed">
-            Every practitioner associated with Prana Wellness is independently verified with the Rehabilitation Council of India (RCI) or State Medical Council. No unverified qualifications or algorithmic replacements.
+            Every practitioner associated with Praanawellcare is independently verified with the Rehabilitation Council of India (RCI) or State Medical Council. No unverified qualifications or algorithmic replacements.
           </p>
 
           {/* Search bar */}

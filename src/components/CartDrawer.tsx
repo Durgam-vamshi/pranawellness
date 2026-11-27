@@ -52,17 +52,17 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
 
   const handleApplyPromo = (e: React.FormEvent) => {
     e.preventDefault();
-    if (promoCode.trim().toUpperCase() === 'PRANA10') {
+    if (promoCode.trim().toUpperCase() === 'PRAANA10') {
       setAppliedDiscount(0.10);
       setPromoMessage('10% Welcome Mindfulness discount applied!');
     } else {
-      setPromoMessage('Invalid promo code. Try "PRANA10" for 10% off.');
+      setPromoMessage('Invalid promo code. Try "PRAANA10" for 10% off.');
     }
   };
 
   const handleCheckoutSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const orderId = `PRANA-ORD-${Math.floor(100000 + Math.random() * 900000)}`;
+    const orderId = `PRAANA-ORD-${Math.floor(100000 + Math.random() * 900000)}`;
     setConfirmedOrderId(orderId);
     onCompleteOrder({
       id: orderId,
@@ -271,7 +271,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                       />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center text-xs text-[#A8B8A0]">
-                        Prana
+                        Praanawellcare
                       </div>
                     )}
                   </div>
@@ -321,7 +321,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                     type="text"
                     value={promoCode}
                     onChange={(e) => setPromoCode(e.target.value)}
-                    placeholder="Promo code (try PRANA10)"
+                    placeholder="Promo code (try PRAANA10)"
                     className="flex-1 bg-white border border-[#E8DFD0] px-3 py-2 rounded-lg text-xs focus:outline-none focus:border-[#24483A] uppercase"
                   />
                   <button

@@ -1,10 +1,14 @@
 import { Expert, Service, WorkshopOrRetreat, JournalArticle, Product } from '../types';
+import heroSanctuaryImg from '../assets/images/prana_hero_sanctuary_1790530694893.jpg';
+import therapyRoomImg from '../assets/images/prana_therapy_room_1790530709831.jpg';
+import retreatNatureImg from '../assets/images/prana_retreat_nature_1790530722975.jpg';
+import mindfulJournalImg from '../assets/images/prana_mindful_journal_1790530734399.jpg';
 
 export const ASSET_IMAGES = {
-  heroSanctuary: '/src/assets/images/prana_hero_sanctuary_1790530694893.jpg',
-  therapyRoom: '/src/assets/images/prana_therapy_room_1790530709831.jpg',
-  retreatNature: '/src/assets/images/prana_retreat_nature_1790530722975.jpg',
-  mindfulJournal: '/src/assets/images/prana_mindful_journal_1790530734399.jpg',
+  heroSanctuary: heroSanctuaryImg,
+  therapyRoom: therapyRoomImg,
+  retreatNature: retreatNatureImg,
+  mindfulJournal: mindfulJournalImg,
 };
 
 export const SERVICES_DATA: Service[] = [
@@ -155,7 +159,7 @@ export const SERVICES_DATA: Service[] = [
     faqList: [
       {
         question: 'Will our company receive private data about which employees attended therapy?',
-        answer: 'Never. Prana Wellness strictly upholds medical privacy. Employers receive aggregate, anonymized engagement and attendance metrics only.'
+        answer: 'Never. Praanawellcare strictly upholds medical privacy. Employers receive aggregate, anonymized engagement and attendance metrics only.'
       }
     ]
   },
@@ -206,7 +210,7 @@ export const EXPERTS_DATA: Expert[] = [
     approach: 'Collaborative, psycho-educational, and medically prudent with a focus on holistic biological equilibrium.',
     consultationFee: 2800,
     availableDays: ['Tuesday', 'Thursday', 'Saturday'],
-    imageUrl: 'https://images.unsplash.com/photo-1594824813633-40e947702657?auto=format&fit=crop&q=80&w=600',
+    imageUrl: 'https://picsum.photos/seed/praana-expert-1/600/600',
     isVerified: true
   },
   {
@@ -225,7 +229,7 @@ export const EXPERTS_DATA: Expert[] = [
     approach: 'Evidence-based cognitive-behavioral and acceptance-commitment therapies tailored to modern urban stressors.',
     consultationFee: 2200,
     availableDays: ['Monday', 'Wednesday', 'Friday'],
-    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=600',
+    imageUrl: 'https://picsum.photos/seed/praana-expert-2/600/600',
     isVerified: true
   },
   {
@@ -244,7 +248,7 @@ export const EXPERTS_DATA: Expert[] = [
     approach: 'Somatic, client-centered, and trauma-informed, honoring the body as an active participant in emotional wellbeing.',
     consultationFee: 2000,
     availableDays: ['Monday', 'Thursday', 'Saturday'],
-    imageUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600',
+    imageUrl: 'https://picsum.photos/seed/praana-expert-3/600/600',
     isVerified: true
   },
   {
@@ -263,7 +267,7 @@ export const EXPERTS_DATA: Expert[] = [
     approach: 'Practical mindfulness, attentional training, and cognitive reframing with non-judgmental accountability.',
     consultationFee: 1800,
     availableDays: ['Wednesday', 'Friday', 'Sunday'],
-    imageUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600',
+    imageUrl: 'https://picsum.photos/seed/praana-expert-4/600/600',
     isVerified: true
   }
 ];
@@ -338,16 +342,16 @@ export const WORKSHOPS_RETREATS_DATA: WorkshopOrRetreat[] = [
       'Parental guidance summary sheet for supportive home environments',
       'Dedicated Q&A with certified adolescent psychologist'
     ],
-    facilitator: 'Kabir Vaswani & Prana Student Fellows',
+    facilitator: 'Kabir Vaswani & Praanawellcare Student Fellows',
     status: 'open',
-    imageUrl: ASSET_IMAGES.therapyRoom
+    imageUrl: 'https://picsum.photos/seed/praana-workshop-3/800/600'
   }
 ];
 
 export const PRODUCTS_DATA: Product[] = [
   {
-    id: 'prana-mindful-journal',
-    name: 'The Prana Mindful Reflection Journal',
+    id: 'praanawellcare-mindful-journal',
+    name: 'The Praanawellcare Mindful Reflection Journal',
     subtitle: 'Linen-bound 180-day guided companion for emotional self-awareness',
     category: 'journals',
     categoryLabel: 'Guided Journals',
@@ -386,7 +390,7 @@ export const PRODUCTS_DATA: Product[] = [
     ],
     dimensions: '10 ml / 0.34 fl. oz.',
     ethicsNote: 'Zero synthetic fragrances, parabens, phthalates, or animal testing.',
-    imageUrl: 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&q=80&w=600',
+    imageUrl: 'https://picsum.photos/seed/praana-product-2/800/600',
     badge: 'Clinical Favorite'
   },
   {
@@ -407,7 +411,7 @@ export const PRODUCTS_DATA: Product[] = [
     ],
     dimensions: '36 cm diameter x 15 cm height (approx. 2.4 kg)',
     ethicsNote: 'Handmade by artisanal women-led textile cooperatives in Karnataka.',
-    imageUrl: 'https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&q=80&w=600'
+    imageUrl: 'https://picsum.photos/seed/praana-product-3/800/600'
   },
   {
     id: 'tibetan-singing-bowl',
@@ -426,7 +430,7 @@ export const PRODUCTS_DATA: Product[] = [
     ],
     dimensions: '5.5 inch diameter, approx. 650g',
     ethicsNote: 'Directly sourced from heritage bronze craftsmen with fair compensation.',
-    imageUrl: 'https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&fit=crop&q=80&w=600'
+    imageUrl: 'https://picsum.photos/seed/praana-product-4/800/600'
   },
   {
     id: 'ashwagandha-calming-tea',
@@ -446,7 +450,7 @@ export const PRODUCTS_DATA: Product[] = [
     ],
     dimensions: '85g loose leaf (approx. 35 soothing servings)',
     ethicsNote: 'Organically grown without chemical pesticides or artificial preservatives.',
-    imageUrl: 'https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&q=80&w=600'
+    imageUrl: 'https://picsum.photos/seed/praana-product-5/800/600'
   },
   {
     id: 'mindful-sanctuary-box',
@@ -460,14 +464,14 @@ export const PRODUCTS_DATA: Product[] = [
     shortDescription: 'Our signature restorative collection packaged in a reusable keepsake box with seed-embedded planting paper.',
     description: 'A thoughtful, compassionate gift for a loved one navigating a major transition, or a deliberate investment in your own emotional sanctuary. Includes the Reflection Journal, Pulse Oil, Nocturne Infusion, and an artisanal studio ceramic tea mug.',
     materials: [
-      'Hardcover Prana Mindful Reflection Journal',
+      'Hardcover Praanawellcare Mindful Reflection Journal',
       'Cedarwood & Vetiver Pulse Oil (10ml)',
       'Nocturne Calming Infusion (85g tin)',
       'Handcrafted studio stoneware ceramic mug with sage glaze'
     ],
     dimensions: 'Rigid kraft keepsake box (32 x 24 x 12 cm)',
     ethicsNote: 'Packaged using 100% recyclable, plastic-free biodegradable cushioning.',
-    imageUrl: ASSET_IMAGES.mindfulJournal,
+    imageUrl: 'https://picsum.photos/seed/praana-product-6/800/600',
     badge: 'Curated Gift'
   }
 ];

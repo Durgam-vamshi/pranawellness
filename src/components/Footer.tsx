@@ -39,7 +39,7 @@ export const Footer: React.FC<FooterProps> = ({
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-6 space-y-2">
             <span className="text-[#A8B8A0] text-xs font-semibold tracking-wider uppercase">
-              The Prana Community
+              The Praanawellcare Community
             </span>
             <h3 className="font-serif text-3xl font-medium tracking-tight text-[#F7F4EC]">
               A little wellbeing in your inbox.
@@ -87,7 +87,7 @@ export const Footer: React.FC<FooterProps> = ({
                     className="mt-0.5 h-4 w-4 rounded border-[#2D5847] bg-[#1A342A] text-[#A8B8A0] focus:ring-0 cursor-pointer"
                   />
                   <label htmlFor="newsletter-consent" className="text-xs text-[#A8B8A0] leading-snug cursor-pointer select-none">
-                    I consent to receiving thoughtful wellness resources and announcements from Prana Wellness in accordance with the Privacy Policy.
+                    I consent to receiving thoughtful wellness resources and announcements from Praanawellcare in accordance with the Privacy Policy.
                   </label>
                 </div>
                 {errorMsg && (
@@ -113,7 +113,7 @@ export const Footer: React.FC<FooterProps> = ({
                 </svg>
               </span>
               <span className="font-serif text-2xl font-semibold text-[#F7F4EC]">
-                Prana Wellness
+                Praanawellcare
               </span>
             </div>
             <p className="text-[#A8B8A0] text-sm leading-relaxed max-w-sm">
@@ -121,7 +121,7 @@ export const Footer: React.FC<FooterProps> = ({
             </p>
             <div className="pt-2 text-xs text-[#A8B8A0] space-y-1">
               <p>Physical Sanctuary: Indiranagar, Bengaluru, KA 560038</p>
-              <p>Email: care@pranawellness.in · Concierge: +91 80 4912 8820</p>
+              <p>Email: care@praanawellcare.in · Concierge: +91 80 4912 8820</p>
             </div>
             <div className="pt-2 flex items-center gap-3">
               <button
@@ -215,7 +215,7 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li>
                 <button onClick={() => onNavigate('journal')} className="hover:text-[#F7F4EC] transition-colors text-left">
-                  The Prana Journal
+                  The Praanawellcare Journal
                 </button>
               </li>
               <li>
@@ -237,17 +237,17 @@ export const Footer: React.FC<FooterProps> = ({
         <div className="mt-12 pt-8 border-t border-[#2D5847] text-xs text-[#A8B8A0] leading-relaxed">
           <p className="mb-2">
             <strong className="text-[#F7F4EC] font-medium">Medical & Clinical Disclaimer: </strong>
-            Prana Wellness provides mental health and wellbeing services through qualified, appropriately registered professionals, subject to availability and individual clinical assessment. Information on this website is provided solely for general educational and informational purposes and is not a substitute for professional medical advice, clinical diagnosis, or individualized psychiatric treatment.
+            Praanawellcare provides mental health and wellbeing services through qualified, appropriately registered professionals, subject to availability and individual clinical assessment. Information on this website is provided solely for general educational and informational purposes and is not a substitute for professional medical advice, clinical diagnosis, or individualized psychiatric treatment.
           </p>
           <p>
             <strong className="text-[#F7F4EC] font-medium">Emergency Notice: </strong>
-            Prana Wellness and this booking portal are not emergency crisis services. If you or someone you know is experiencing acute distress, thoughts of self-harm, or an emergency, please contact local emergency services or call <strong>Tele-MANAS (14416)</strong> or <strong>KIRAN (1800-599-0019)</strong> immediately.
+            Praanawellcare and this booking portal are not emergency crisis services. If you or someone you know is experiencing acute distress, thoughts of self-harm, or an emergency, please contact local emergency services or call <strong>Tele-MANAS (14416)</strong> or <strong>KIRAN (1800-599-0019)</strong> immediately.
           </p>
         </div>
 
         {/* Bottom Bar */}
         <div className="mt-8 pt-6 border-t border-[#1A342A] flex flex-col sm:flex-row items-center justify-between text-xs text-[#A8B8A0] gap-4">
-          <p>© {new Date().getFullYear()} Prana Wellness Private Limited. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Praanawellcare Private Limited. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-4">
             <button onClick={() => onNavigate('contact')} className="hover:text-[#F7F4EC] transition-colors">
               Privacy Policy

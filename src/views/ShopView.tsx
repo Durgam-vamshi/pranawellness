@@ -109,7 +109,7 @@ export const ShopView: React.FC<ShopViewProps> = ({
                     />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center text-xs text-[#5A645C]">
-                      Prana Essentials
+                      Praanawellcare Essentials
                     </div>
                   )}
 
@@ -186,7 +186,7 @@ export const ShopView: React.FC<ShopViewProps> = ({
             Ethical Wellness Standard
           </span>
           <p className="text-xs text-[#5A645C] leading-relaxed">
-            Prana products are designed as supportive somatic anchors for mindfulness, rest, and sensory grounding. We make no unscientific health claims; our wellness products do not diagnose, treat, or replace professional psychiatric or psychological care.
+            Praanawellcare products are designed as supportive somatic anchors for mindfulness, rest, and sensory grounding. We make no unscientific health claims; our wellness products do not diagnose, treat, or replace professional psychiatric or psychological care.
           </p>
         </div>
       </section>
@@ -216,7 +216,7 @@ export const ShopView: React.FC<ShopViewProps> = ({
                   />
                 ) : (
                   <div className="w-full h-full flex items-center justify-center text-xs text-[#5A645C]">
-                    Prana Wellness
+                    Praanawellcare
                   </div>
                 )}
               </div>

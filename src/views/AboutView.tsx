@@ -43,13 +43,13 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onOpenBooking 
       <section className="py-16 sm:py-24 border-b border-[#E8DFD0] bg-[#FCFAF6]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <span className="text-xs font-semibold uppercase tracking-wider text-[#A86C53]">
-            About Prana Wellness
+            About Praanawellcare
           </span>
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium tracking-tight text-[#24483A] text-balance">
             A sanctuary where clinical rigor meets human warmth.
           </h1>
           <p className="text-base sm:text-lg text-[#5A645C] max-w-2xl mx-auto leading-relaxed pt-2">
-            Prana Wellness was founded on a simple observation: conventional mental healthcare is often fragmented, sterile, and intimidating, while superficial lifestyle trends lack therapeutic depth. We exist to unite both.
+            Praanawellcare was founded on a simple observation: conventional mental healthcare is often fragmented, sterile, and intimidating, while superficial lifestyle trends lack therapeutic depth. We exist to unite both.
           </p>
         </div>
       </section>
@@ -64,7 +64,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onOpenBooking 
                 Our Genesis
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#24483A] tracking-tight">
-                Why we created Prana Wellness
+                Why we created Praanawellcare
               </h2>
               <div className="space-y-4 text-sm text-[#5A645C] leading-relaxed">
                 <p>
@@ -74,7 +74,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onOpenBooking 
                   Too often, seeking mental healthcare in India feels like navigating a medical labyrinth of cold waiting rooms, hurried prescriptions, and persistent social stigma. Alternatively, people turn to generic wellness apps that offer temporary relief without professional clinical guidance.
                 </p>
                 <p>
-                  Prana Wellness bridges this divide. We built a welcoming, nature-inspired ecosystem where individuals can consult top-tier clinical psychologists and psychiatrists with the same dignity and aesthetic care as stepping into a restorative retreat.
+                  Praanawellcare bridges this divide. We built a welcoming, nature-inspired ecosystem where individuals can consult top-tier clinical psychologists and psychiatrists with the same dignity and aesthetic care as stepping into a restorative retreat.
                 </p>
               </div>
 
@@ -90,7 +90,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onNavigate, onOpenBooking 
               <div className="rounded-3xl overflow-hidden shadow-lg aspect-4/3 bg-[#E8DFD0] border border-[#E8DFD0]">
                 <img
                   src={ASSET_IMAGES.therapyRoom}
-                  alt="Prana Wellness consultation room"
+                  alt="Praanawellcare consultation room"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover"
                 />

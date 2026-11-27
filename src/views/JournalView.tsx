@@ -47,7 +47,7 @@ export const JournalView: React.FC<JournalViewProps> = ({
       <section className="py-16 sm:py-20 border-b border-[#E8DFD0] bg-[#FCFAF6]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
           <span className="text-xs font-semibold uppercase tracking-wider text-[#A86C53]">
-            The Prana Journal
+            The Praanawellcare Journal
           </span>
           <h1 className="font-serif text-4xl sm:text-5xl font-medium tracking-tight text-[#24483A]">
             Perspectives on the Mind, Body & Living

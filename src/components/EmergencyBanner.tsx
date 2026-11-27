@@ -80,7 +80,7 @@ export const EmergencyBanner: React.FC<EmergencyBannerProps> = ({ isOpen, onClos
               You are not alone. Help is available right now.
             </h3>
             <p className="text-[#5A645C] text-sm mt-1 leading-relaxed">
-              Prana Wellness is an outpatient and elective wellness practice, not an emergency facility. If you or someone you care about is experiencing thoughts of suicide, acute distress, or imminent danger, please reach out to one of these free, confidential helplines immediately.
+              Praanawellcare is an outpatient and elective wellness practice, not an emergency facility. If you or someone you care about is experiencing thoughts of suicide, acute distress, or imminent danger, please reach out to one of these free, confidential helplines immediately.
             </p>
           </div>
         </div>

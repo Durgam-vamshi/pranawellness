@@ -121,7 +121,7 @@ export const WorkshopsView: React.FC<WorkshopsViewProps> = ({
                     />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center text-xs text-[#5A645C]">
-                      Prana Wellness Retreat
+                      Praanawellcare Retreat
                     </div>
                   )}
                   <div className="absolute top-4 left-4 bg-[#F7F4EC]/90 backdrop-blur-xs text-[11px] font-semibold text-[#24483A] px-3 py-1 rounded-md">

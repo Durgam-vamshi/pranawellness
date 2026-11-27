@@ -82,7 +82,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <div className="relative rounded-3xl overflow-hidden shadow-xl aspect-4/3 lg:aspect-5/6 bg-[#E8DFD0] border border-[#E8DFD0]">
                 <img
                   src={ASSET_IMAGES.heroSanctuary}
-                  alt="Prana Wellness contemporary peaceful mental health sanctuary"
+                  alt="Praanawellcare contemporary peaceful mental health sanctuary"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transition-transform duration-700 hover:scale-102"
                 />
@@ -117,7 +117,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               Wellbeing is more than the absence of stress.
             </h2>
             <p className="text-sm text-[#5A645C] leading-relaxed">
-              True emotional health is a living practice. Prana Wellness unites clinical excellence with everyday mindfulness, creating a continuum of care from acute relief to lifelong thriving.
+              True emotional health is a living practice. Praanawellcare unites clinical excellence with everyday mindfulness, creating a continuum of care from acute relief to lifelong thriving.
             </p>
           </div>
 
@@ -276,7 +276,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 Care begins with the right connection.
               </h2>
               <p className="text-xs text-[#5A645C] mt-2 max-w-xl">
-                Every practitioner at Prana holds verified statutory registration, postgraduate credentials from premier institutions, and adheres to strict ethical non-judgment.
+                Every practitioner at Praanawellcare holds verified statutory registration, postgraduate credentials from premier institutions, and adheres to strict ethical non-judgment.
               </p>
             </div>
             <button
@@ -358,7 +358,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           
           <div className="max-w-2xl mx-auto text-center space-y-3 mb-16">
             <span className="text-xs font-semibold uppercase tracking-wider text-[#A86C53]">
-              The Prana Journey
+              The Praanawellcare Journey
             </span>
             <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#24483A] tracking-tight">
               A thoughtful path to sustained equilibrium.
@@ -539,7 +539,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center text-xs text-[#5A645C]">
-                      Prana Wellness
+                      Praanawellcare
                     </div>
                   )}
                   {product.badge && (
@@ -591,14 +591,14 @@ export const HomeView: React.FC<HomeViewProps> = ({
       </section>
 
 
-      {/* 8. THE PRANA JOURNAL PREVIEW */}
+      {/* 8. THE PRAANAWELLCARE JOURNAL PREVIEW */}
       <section className="py-20 bg-[#FCFAF6] border-b border-[#E8DFD0]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
             <div>
               <span className="text-xs font-semibold uppercase tracking-wider text-[#A86C53]">
-                The Prana Journal
+                The Praanawellcare Journal
               </span>
               <h2 className="font-serif text-3xl sm:text-4xl font-medium text-[#24483A] tracking-tight mt-1">
                 A healthier perspective starts with understanding.

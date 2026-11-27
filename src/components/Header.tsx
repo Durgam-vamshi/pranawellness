@@ -77,7 +77,7 @@ export const Header: React.FC<HeaderProps> = ({
           <button
             onClick={() => handleNavClick('home')}
             className="flex items-center gap-2.5 text-left group focus:outline-none"
-            aria-label="Prana Wellness Home"
+            aria-label="Praanawellcare Home"
           >
             {/* Minimal botanical emblem */}
             <span className="w-8 h-8 rounded-full bg-[#24483A] text-[#F7F4EC] flex items-center justify-center transition-transform group-hover:scale-105">
@@ -87,7 +87,7 @@ export const Header: React.FC<HeaderProps> = ({
               </svg>
             </span>
             <span className="font-serif text-2xl font-semibold tracking-tight text-[#24483A]">
-              Prana Wellness
+              Praanawellcare
             </span>
           </button>
 

@@ -40,7 +40,7 @@ export default function App() {
   // App data store (accumulates live simulated submissions)
   const [bookings, setBookings] = useState<BookingRequest[]>([
     {
-      id: 'PRANA-7412-2026',
+      id: 'PRAANA-7412-2026',
       createdAt: new Date(Date.now() - 3600000 * 2).toISOString(),
       serviceId: 'individual-therapy',
       serviceTitle: 'Individual Therapy & Counselling',

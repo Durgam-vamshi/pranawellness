@@ -5,7 +5,7 @@ export const WhatsAppButton: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const phoneNumber = '+918049128820';
   const prefilledMessage = encodeURIComponent(
-    'Hello Prana Wellness, I would like to know more about your services and upcoming programs.'
+    'Hello Praanawellcare, I would like to know more about your services and upcoming programs.'
   );
   const waUrl = `https://wa.me/${phoneNumber.replace(/[^0-9]/g, '')}?text=${prefilledMessage}`;
 
@@ -20,7 +20,7 @@ export const WhatsAppButton: React.FC = () => {
                 <MessageCircle className="w-4 h-4" />
               </span>
               <div>
-                <h4 className="text-xs font-semibold text-[#24483A]">Prana Wellness Concierge</h4>
+                <h4 className="text-xs font-semibold text-[#24483A]">Praanawellcare Concierge</h4>
                 <p className="text-[11px] text-[#5A645C]">Typical reply: under 15 mins</p>
               </div>
             </div>
@@ -58,7 +58,7 @@ export const WhatsAppButton: React.FC = () => {
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="w-13 h-13 rounded-full bg-[#24483A] text-white shadow-lg hover:shadow-xl hover:scale-105 active:scale-95 transition-all flex items-center justify-center border-2 border-[#A8B8A0]/40 group"
-        aria-label="Chat on WhatsApp with Prana Wellness Concierge"
+        aria-label="Chat on WhatsApp with Praanawellcare Concierge"
       >
         <MessageCircle className="w-6 h-6 transition-transform group-hover:rotate-6" />
       </button>

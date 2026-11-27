@@ -87,7 +87,7 @@ export const BookingModal: React.FC<BookingModalProps> = ({
     if (!name || !email || !phone) return;
 
     const newBooking: BookingRequest = {
-      id: `PRANA-${Math.floor(1000 + Math.random() * 9000)}-${new Date().getFullYear()}`,
+      id: `PRAANA-${Math.floor(1000 + Math.random() * 9000)}-${new Date().getFullYear()}`,
       createdAt: new Date().toISOString(),
       serviceId: selectedServiceId,
       serviceTitle: currentService.title,

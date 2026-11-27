@@ -96,7 +96,7 @@ export const ContactView: React.FC<ContactViewProps> = ({
             <div className="lg:col-span-5 space-y-8">
               <div>
                 <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#24483A]">
-                  Prana Wellness Concierge
+                  Praanawellcare Concierge
                 </h2>
                 <p className="text-xs text-[#5A645C] mt-1 leading-relaxed">
                   Connect with our clinical intake team for confidential scheduling assistance and general enquiries.
@@ -139,8 +139,8 @@ export const ContactView: React.FC<ContactViewProps> = ({
                     <strong className="text-sm font-semibold text-[#303832] block">
                       Electronic Inquiries
                     </strong>
-                    <p className="mt-1">Appointments: care@pranawellness.in</p>
-                    <p>Workplace & Corporate: partnerships@pranawellness.in</p>
+                    <p className="mt-1">Appointments: care@praanawellcare.in</p>
+                    <p>Workplace & Corporate: partnerships@praanawellcare.in</p>
                   </div>
                 </div>
               </div>
@@ -152,7 +152,7 @@ export const ContactView: React.FC<ContactViewProps> = ({
                   <span>Immediate Crisis Support</span>
                 </div>
                 <p className="text-[11px] text-[#5A645C] leading-relaxed">
-                  Prana Wellness is not an acute emergency hospital. If you are experiencing suicidal thoughts or severe distress, please use our 24/7 National Crisis portal.
+                  Praanawellcare is not an acute emergency hospital. If you are experiencing suicidal thoughts or severe distress, please use our 24/7 National Crisis portal.
                 </p>
                 <button
                   onClick={onOpenEmergency}
@@ -307,7 +307,7 @@ export const ContactView: React.FC<ContactViewProps> = ({
               Common Questions
             </span>
             <h2 className="font-serif text-3xl font-medium text-[#24483A]">
-              Everything you need to know about care at Prana
+              Everything you need to know about care at Praanawellcare
             </h2>
             <p className="text-xs text-[#5A645C]">
               Transparent answers to help you begin your journey with clarity and confidence.
