@@ -210,7 +210,7 @@ export const EXPERTS_DATA: Expert[] = [
     approach: 'Collaborative, psycho-educational, and medically prudent with a focus on holistic biological equilibrium.',
     consultationFee: 2800,
     availableDays: ['Tuesday', 'Thursday', 'Saturday'],
-    imageUrl: 'https://picsum.photos/seed/praana-expert-1/600/600',
+    imageUrl: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&q=80&w=600',
     isVerified: true
   },
   {
@@ -229,7 +229,7 @@ export const EXPERTS_DATA: Expert[] = [
     approach: 'Evidence-based cognitive-behavioral and acceptance-commitment therapies tailored to modern urban stressors.',
     consultationFee: 2200,
     availableDays: ['Monday', 'Wednesday', 'Friday'],
-    imageUrl: 'https://picsum.photos/seed/praana-expert-2/600/600',
+    imageUrl: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&q=80&w=600',
     isVerified: true
   },
   {
@@ -248,7 +248,7 @@ export const EXPERTS_DATA: Expert[] = [
     approach: 'Somatic, client-centered, and trauma-informed, honoring the body as an active participant in emotional wellbeing.',
     consultationFee: 2000,
     availableDays: ['Monday', 'Thursday', 'Saturday'],
-    imageUrl: 'https://picsum.photos/seed/praana-expert-3/600/600',
+    imageUrl: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600',
     isVerified: true
   },
   {
@@ -267,7 +267,7 @@ export const EXPERTS_DATA: Expert[] = [
     approach: 'Practical mindfulness, attentional training, and cognitive reframing with non-judgmental accountability.',
     consultationFee: 1800,
     availableDays: ['Wednesday', 'Friday', 'Sunday'],
-    imageUrl: 'https://picsum.photos/seed/praana-expert-4/600/600',
+    imageUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600',
     isVerified: true
   }
 ];
@@ -344,7 +344,7 @@ export const WORKSHOPS_RETREATS_DATA: WorkshopOrRetreat[] = [
     ],
     facilitator: 'Kabir Vaswani & Praanawellcare Student Fellows',
     status: 'open',
-    imageUrl: 'https://picsum.photos/seed/praana-workshop-3/800/600'
+    imageUrl: ASSET_IMAGES.therapyRoom
   }
 ];
 
@@ -390,7 +390,7 @@ export const PRODUCTS_DATA: Product[] = [
     ],
     dimensions: '10 ml / 0.34 fl. oz.',
     ethicsNote: 'Zero synthetic fragrances, parabens, phthalates, or animal testing.',
-    imageUrl: 'https://picsum.photos/seed/praana-product-2/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&q=80&w=600',
     badge: 'Clinical Favorite'
   },
   {
@@ -411,7 +411,7 @@ export const PRODUCTS_DATA: Product[] = [
     ],
     dimensions: '36 cm diameter x 15 cm height (approx. 2.4 kg)',
     ethicsNote: 'Handmade by artisanal women-led textile cooperatives in Karnataka.',
-    imageUrl: 'https://picsum.photos/seed/praana-product-3/800/600'
+    imageUrl: 'https://images.unsplash.com/photo-1545205597-3d9d02c29597?auto=format&fit=crop&q=80&w=600'
   },
   {
     id: 'tibetan-singing-bowl',
@@ -430,7 +430,7 @@ export const PRODUCTS_DATA: Product[] = [
     ],
     dimensions: '5.5 inch diameter, approx. 650g',
     ethicsNote: 'Directly sourced from heritage bronze craftsmen with fair compensation.',
-    imageUrl: 'https://picsum.photos/seed/praana-product-4/800/600'
+    imageUrl: 'https://images.unsplash.com/photo-1512438248247-f0f2a5a8b7f0?auto=format&fit=crop&q=80&w=600'
   },
   {
     id: 'ashwagandha-calming-tea',
@@ -450,7 +450,7 @@ export const PRODUCTS_DATA: Product[] = [
     ],
     dimensions: '85g loose leaf (approx. 35 soothing servings)',
     ethicsNote: 'Organically grown without chemical pesticides or artificial preservatives.',
-    imageUrl: 'https://picsum.photos/seed/praana-product-5/800/600'
+    imageUrl: 'https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&q=80&w=600'
   },
   {
     id: 'mindful-sanctuary-box',
@@ -471,7 +471,7 @@ export const PRODUCTS_DATA: Product[] = [
     ],
     dimensions: 'Rigid kraft keepsake box (32 x 24 x 12 cm)',
     ethicsNote: 'Packaged using 100% recyclable, plastic-free biodegradable cushioning.',
-    imageUrl: 'https://picsum.photos/seed/praana-product-6/800/600',
+    imageUrl: ASSET_IMAGES.mindfulJournal,
     badge: 'Curated Gift'
   }
 ];
