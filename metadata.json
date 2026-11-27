@@ -1,0 +1,6 @@
+{
+  "name": "Prana Wellness",
+  "description": "A calmer mind. A more balanced life. Premium mental wellbeing platform featuring clinical therapy, psychiatric consultations, corporate & student wellness workshops, retreats, and curated mindful living essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
